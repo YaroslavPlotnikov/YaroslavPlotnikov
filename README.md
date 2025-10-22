@@ -1,4 +1,8 @@
-## Hi there 👋
+# About
+- Senior Data Scientist with 4+ years of experience.  
+- Delivered ML products - from ideation and data exploration to production deployment and A/B monitoring. Built solutions for search, recommendations, fintech, and retail.  
+- Proficient in Python, Apache Spark, Airflow, MLflow, classical ML (LightGBM, CatBoost, XGBoost), and deep learning (PyTorch, TensorFlow, LLMs, BERT/GPT).
+- Experienced team player and mentor: led interns and mid-level data scientists while fostering close collaboration with MLOps and product teams.
 
 <!--
 **YaroslavPlotnikov/YaroslavPlotnikov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
